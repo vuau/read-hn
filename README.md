@@ -38,3 +38,5 @@ bun server/index.ts   # API on :8100 (reader proxy, SSRF-guarded)
 yarn dev-local        # vite proxies /api to :8100
 ```
 Production: `docker build .` — Bun serves `dist` and `/api/handler`.
+
+Live: https://hn.vuau.xyz
