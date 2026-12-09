@@ -29,4 +29,12 @@ Using the HackerNews API available at https://github.com/HackerNews/API to build
 - Navigation: React Router
 - Data caching: React Query
 - Unit Test: Jest & React Testing Library
-- Deployment: Vercel
+- Deployment: Docker on VPS (Bun server serves `dist` + `/api/handler` reader proxy), behind Cloudflare Tunnel
+
+## Development
+```
+yarn install
+bun server/index.ts   # API on :8100 (reader proxy, SSRF-guarded)
+yarn dev-local        # vite proxies /api to :8100
+```
+Production: `docker build .` — Bun serves `dist` and `/api/handler`.

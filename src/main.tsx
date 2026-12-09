@@ -5,9 +5,7 @@ import { RouterProvider } from 'react-router-dom';
 import { router } from './routes';
 import "@reach/dialog/styles.css";
 import './water.css';
-import { inject } from '@vercel/analytics';
 
-inject();
 const queryClient = new QueryClient()
 
 ReactDOM.createRoot(document.querySelector('#app') as HTMLElement).render(

@@ -1,5 +1,4 @@
 import { defineConfig } from 'vite'
-import vercel from 'vite-plugin-vercel'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 import { resolve } from 'path'
@@ -59,5 +58,6 @@ export default defineConfig({
         skipWaiting: true
       }
     }),
-    react(), vercel()],
+    react()],
+  server: { proxy: { '/api': 'http://localhost:8100' } },
 })
